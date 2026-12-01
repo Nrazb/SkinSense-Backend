@@ -1,24 +1,15 @@
-
-# Virtual Environment
 .venv/
-venv/
-env/
-
-# Python Cache
 __pycache__/
 *.py[cod]
-*.pyo
-
-# Environment Variables
 .env
-
-# VS Code
-.vscode/
-
-# Jupyter Notebook
-.ipynb_checkpoints/
-
-# Temporary Files
-*.log
-.DS_Store
-Thumbs.db
+dataset/raw/*
+dataset/split/*
+dataset/cleaned/*
+dataset/test_images/*
+!dataset/raw/.gitkeep
+dataset/processed/*
+!dataset/processed/.gitkeep
+training/outputs/*
+!training/outputs/.gitkeep
+app/models/*
+!app/models/.gitkeep
