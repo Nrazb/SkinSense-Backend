@@ -43,9 +43,13 @@ class SkinPredictor:
                 "Output preprocessing harus berupa dictionary."
             )
 
+        # Status yang dihasilkan oleh FacePreprocessor.process_image()
         valid_statuses = [
+            "face_cropped",
+            "face_detected_no_crop",
+            "closeup_no_crop",
             "face_detected",
-            "fallback_assumed_pre_cropped"
+            "fallback_assumed_pre_cropped",
         ]
 
         if result.get("status") not in valid_statuses:

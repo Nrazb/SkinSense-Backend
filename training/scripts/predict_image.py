@@ -1,8 +1,7 @@
-
 from pathlib import Path
 from app.computer_vision.prediction import SkinPredictor
 
-IMAGE_PATH = Path("dataset/test_images/tes-oily.webp")
+IMAGE_PATH = Path("dataset/test_images/oily.png")
 
 def main():
     predictor = SkinPredictor()
