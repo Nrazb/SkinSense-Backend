@@ -1,0 +1,746 @@
+ingredient,oil_control,hydration,gentleness,attention,aliases,sumber,jumlah_produk
+Glycerin,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),7814
+Phenoxyethanol,0.2,0.1,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),4469
+Butylene Glycol,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),4335
+Ethylhexylglycerin,0.2,0.1,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),3959
+Sodium Hyaluronate,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),3504
+Disodium Edta,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),3408
+Xanthan Gum,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),3407
+Parfum,0.2,0.2,0.2,1,Fragrance,turunan aturan dari ingredients_category.xlsx (function/warning),3182
+Tocopherol,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),3178
+Citric Acid,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),2985
+Caprylyl Glycol,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2864
+"1,2-Hexanediol",0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2662
+Propanediol,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2542
+Panthenol,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2236
+Dimethicone,0.1,0.8,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2220
+Tocopheryl Acetate,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2201
+Niacinamide,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2166
+Caprylic/Capric Triglyceride,0.0,0.7,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2114
+Sodium Hydroxide,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),2019
+Carbomer,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1970
+Sodium Benzoate,0.2,0.1,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1864
+Pentylene Glycol,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1841
+Glyceryl Stearate,0.0,0.2,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1831
+Cetearyl Alcohol,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1757
+Potassium Sorbate,0.2,0.1,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1635
+Allantoin,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1570
+Stearic Acid,0.0,0.2,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1403
+Squalane,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1326
+Camellia Sinensis Leaf Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1285
+Limonene,0.3,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),1238
+Linalool,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),1237
+Sodium Chloride,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1201
+Propylene Glycol,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1180
+Silica,0.4,0.2,0.8,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1104
+Acrylates/C10-30 Alkyl Acrylate Crosspolymer,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1097
+Helianthus Annuus Seed Oil,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1074
+Betaine,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1049
+Cetyl Alcohol,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1048
+Dipropylene Glycol,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1038
+Adenosine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1012
+Polysorbate 20,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),992
+Hydrogenated Lecithin,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),971
+Ceramide Np,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),914
+Tromethamine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),904
+Centella Asiatica Extract,0.2,0.3,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),900
+Lecithin,0.2,0.7,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),894
+Sodium Citrate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),884
+Cyclopentasiloxane,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),843
+Lactic Acid,0.2,0.2,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),811
+Arginine,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),806
+PEG-100 Stearate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),806
+Alcohol,1.0,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),804
+Hyaluronic Acid,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),798
+Hydrolyzed Hyaluronic Acid,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),734
+Chlorphenesin,0.2,0.1,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),697
+Simmondsia Chinensis Seed Oil,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),671
+Sodium Pca,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),669
+Hydroxyacetophenone,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),666
+Salicylic Acid,0.2,0.2,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),659
+Ammonium Acryloyldimethyltaurate/Vp Copolymer,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),652
+Alcohol Denat,1.0,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),641
+Citronellol,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),598
+Cocamidopropyl Betaine,0.6,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),593
+Ascorbic Acid,0.2,0.3,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),593
+Sorbitan Olivate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),589
+Glyceryl Caprylate,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),583
+Behenyl Alcohol,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),571
+Geraniol,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),571
+Palmitic Acid,0.0,0.2,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),571
+Bisabolol,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),565
+Trehalose,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),563
+Glycyrrhiza Glabra Root Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),557
+Dipotassium Glycyrrhizate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),550
+Potassium Hydroxide,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),548
+Maltodextrin,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),548
+Cholesterol,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),539
+Hydroxyethylcellulose,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),533
+Decyl Glucoside,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),532
+Chamomilla Recutita Flower Extract,0.2,0.3,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),523
+Polysorbate 60,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),519
+Cetearyl Olivate,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),513
+Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),501
+Sodium Phytate,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),490
+Aloe Barbadensis Leaf Extract,0.2,0.3,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),485
+Glucose,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),481
+Beta-Glucan,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),478
+Sorbitol,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),447
+Sodium Polyacrylate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),440
+Sodium Lactate,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),431
+Acrylates Copolymer,0.2,0.4,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),425
+Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),425
+Myristic Acid,0.3,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),423
+Sorbitan Isostearate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),421
+Glycolic Acid,0.2,0.2,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),421
+Olea Europaea Fruit Oil,0.0,0.7,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),421
+Methylpropanediol,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),418
+Gluconolactone,0.2,0.2,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),411
+Ceramide Ap,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),403
+Lavandula Angustifolia Oil,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),393
+Ethylhexyl Salicylate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),387
+Ascorbyl Palmitate,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),386
+Sodium Hyaluronate Crosspolymer,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),384
+Citral,0.2,0.2,0.2,1,,turunan aturan dari ingredients_category.xlsx (function/warning),383
+Cyclohexasiloxane,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),379
+PEG-40 Hydrogenated Castor Oil,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),371
+Coco-Glucoside,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),370
+Dimethiconol,0.1,0.8,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),370
+Polysorbate 80,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),369
+Xylitol,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),367
+Madecassoside,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),363
+Diethylamino Hydroxybenzoyl Hexyl Benzoate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),360
+Mica,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),358
+Melia Azadirachta Leaf Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),354
+Tetrasodium Edta,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),354
+Potassium Cetyl Phosphate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),351
+Sodium Ascorbyl Phosphate,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),347
+Ci 77891,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),346
+Phytosphingosine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),346
+Curcuma Longa Root Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),342
+Ascorbyl Tetraisopalmitate,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),339
+Caffeine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),339
+Ethylhexyl Methoxycinnamate,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),338
+Sodium Stearoyl Glutamate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),331
+Coco-Caprylate/Caprate,0.6,0.2,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),331
+Sodium Acetylated Hyaluronate,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),329
+Triethoxycaprylylsilane,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),327
+Portulaca Oleracea Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),327
+Rosa Damascena Flower Water,0.3,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),324
+Trisodium Ethylenediamine Disuccinate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),320
+Urea,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),320
+Dimethicone/Vinyl Dimethicone Crosspolymer,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),315
+Glycine,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),314
+Citrus Aurantium Bergamia Fruit Oil,0.2,0.2,0.3,1,,turunan aturan dari ingredients_category.xlsx (function/warning),312
+Lauric Acid,0.3,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),309
+Retinyl Palmitate,0.2,0.3,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),307
+Citrus Aurantium Dulcis Peel Oil,0.2,0.2,0.3,1,,turunan aturan dari ingredients_category.xlsx (function/warning),304
+Melia Azadirachta Flower Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),304
+Ci 77492,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),303
+Serine,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),303
+Cetyl Ethylhexanoate,0.0,0.7,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),302
+Glycine Soja Oil,0.0,0.7,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),301
+Polyacrylate Crosspolymer-6,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),300
+Glyceryl Stearate Se,0.0,0.2,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),298
+Hydrolyzed Sodium Hyaluronate,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),293
+Scutellaria Baicalensis Root Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),293
+Caprylhydroxamic Acid,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),292
+Caprylyl Methicone,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),291
+Saccharide Isomerate,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),291
+Glyceryl Stearate Citrate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),290
+Retinol,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),290
+Ascorbyl Glucoside,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),289
+Polyglyceryl-10 Laurate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),287
+Calendula Officinalis Flower Extract,0.2,0.3,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),285
+Dextrin,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),281
+Prunus Amygdalus Dulcis Oil,0.1,0.7,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),279
+Persea Gratissima Oil,0.0,0.7,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),277
+Ceramide Eop,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),272
+Asiaticoside,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),270
+Palmitoyl Tetrapeptide-7,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),269
+Salix Alba Bark Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),266
+Sorbic Acid,0.2,0.1,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),266
+Avena Sativa Kernel Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),265
+Hexyl Cinnamal,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),264
+Acetyl Hexapeptide-8,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),263
+Glycereth-26,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),262
+Ocimum Sanctum Leaf Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),262
+Palmitoyl Tripeptide-1,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),262
+Hydrogenated Polyisobutene,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),255
+Corallina Officinalis Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),252
+Melaleuca Alternifolia Leaf Oil,0.2,0.2,0.2,1,,turunan aturan dari ingredients_category.xlsx (function/warning),249
+Lactobacillus Ferment,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),248
+Isododecane,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),247
+Cellulose Gum,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),244
+Proline,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),244
+Jojoba Esters,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),241
+Polyglyceryl-3 Methylglucose Distearate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),240
+Pelargonium Graveolens Flower Oil,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),238
+PEG-60 Hydrogenated Castor Oil,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),237
+Ceramide Ns,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),236
+Panax Ginseng Root Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),236
+Hydrolyzed Collagen,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),231
+Alanine,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),229
+Asiatic Acid,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),224
+Madecassic Acid,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),224
+Lauryl Glucoside,0.6,0.2,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),222
+Anhydroxylitol,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),220
+Laureth-7,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),220
+Sodium Cocoyl Isethionate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),218
+Polyacrylamide,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),217
+Fructooligosaccharides,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),217
+Xylitylglucoside,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),216
+Polyisobutene,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),216
+PEG-8,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),216
+Bht,0.2,0.3,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),215
+Beeswax,0.0,0.8,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),215
+C13-14 Isoparaffin,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),213
+Saccharum Officinarum Extract,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),213
+Carthamus Tinctorius Seed Oil,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),205
+Pullulan,0.2,0.4,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),205
+Ci 42090,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),205
+Sodium Methyl Cocoyl Taurate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),204
+Phenyl Trimethicone,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),203
+Houttuynia Cordata Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),197
+Dibutyl Adipate,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),196
+Arachidyl Alcohol,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),195
+Threonine,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),195
+Sodium Lauroyl Lactylate,0.6,0.2,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),193
+Ci 19140,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),193
+Phenethyl Alcohol,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),192
+3-O-Ethyl Ascorbic Acid,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),186
+Sodium Laureth Sulfate,0.8,0.1,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),185
+Hydroxypropyltrimonium Hyaluronate,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),185
+Arachidyl Glucoside,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),183
+Macadamia Ternifolia Seed Oil,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),182
+Zinc Pca,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),181
+Triethylhexanoin,0.0,0.7,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),179
+Methyl Gluceth-20,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),178
+Oryza Sativa Bran Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),174
+Rosmarinus Officinalis Leaf Oil,0.2,0.3,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),173
+Mannitol,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),171
+Coccinia Indica Fruit Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),171
+Polyquaternium-51,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),165
+Pentaerythrityl Tetra-Di-T-Butyl Hydroxyhydrocinnamate,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),165
+Aminomethyl Propanol,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),165
+Chlorella Vulgaris Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),164
+Solanum Melongena Fruit Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),164
+Coco-Betaine,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),162
+Sodium Metabisulfite,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),161
+Acetyl Glucosamine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),159
+Ulmus Davidiana Root Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),157
+Copper Tripeptide-1,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),157
+Glutathione,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),157
+Dimethyl Isosorbide,0.3,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),155
+Bifida Ferment Lysate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),155
+Phytic Acid,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),154
+Glutamic Acid,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),154
+Microcrystalline Cellulose,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),153
+Fructose,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),153
+Glyceryl Acrylate/Acrylic Acid Copolymer,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),152
+Moringa Oleifera Seed Oil,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),151
+Magnesium Ascorbyl Phosphate,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),150
+Polyacrylate-13,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),149
+Pentaerythrityl Tetraethylhexanoate,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),149
+Sodium Cocoyl Glutamate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),148
+Oryza Sativa Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),147
+Glyceryl Oleate,0.0,0.7,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),145
+Bis-PEG-18 Methyl Ether Dimethyl Silane,0.3,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),144
+Glycol Distearate,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),144
+Valine,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),144
+Disodium Phosphate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),142
+Histidine,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),141
+Styrene/Acrylates Copolymer,0.2,0.4,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),141
+Acacia Senegal Gum,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),141
+Biotin,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),141
+Terminalia Ferdinandiana Fruit Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),140
+Aspartic Acid,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),137
+Ferulic Acid,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),137
+Phenylalanine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),136
+Palmitoyl Pentapeptide-4,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),136
+Melaleuca Alternifolia Leaf Extract,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),135
+Laminaria Digitata Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),134
+Diglycerin,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),134
+Kaolin,1.0,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),133
+Hamamelis Virginiana Extract,1.0,0.3,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),132
+Potassium Cocoyl Glycinate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),132
+Centella Asiatica Leaf Extract,0.2,0.3,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),131
+Zea Mays Starch,0.2,0.8,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),131
+Polymethyl Methacrylate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),130
+Isoleucine,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),128
+Hydroxypropyl Cyclodextrin,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),128
+Daucus Carota Sativa Root Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),127
+Caprylyl/Capryl Glucoside,0.6,0.2,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),126
+Cyanocobalamin,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),125
+Capryloyl Salicylic Acid,0.2,0.2,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),125
+Calcium Gluconate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),124
+Anthemis Nobilis Flower Extract,0.2,0.3,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),124
+Phytosterols,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),124
+Polyglutamic Acid,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),123
+Polyquaternium-7,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),122
+Sea Water,0.5,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),122
+Sodium Polyacryloyldimethyl Taurate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),121
+PPG-26-Buteth-26,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),121
+C12-20 Alkyl Glucoside,0.6,0.2,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),120
+Anthemis Nobilis Flower Oil,0.2,0.7,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),118
+Lysine,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),117
+Steareth-21,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),117
+Theobroma Cacao Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),117
+Yeast Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),116
+Polyglycerin-3,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),115
+Potassium Hyaluronate,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),115
+C14-22 Alcohols,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),114
+Tin Oxide,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),112
+Tranexamic Acid,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),111
+Cocamidopropyl Hydroxysultaine,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),110
+Ectoin,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),110
+Ficus Carica Fruit Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),110
+Cellulose,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),109
+Methyl Trimethicone,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),109
+Hydrogenated Starch Hydrolysate,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),109
+Rubus Idaeus Fruit Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),108
+Palmitoyl Tripeptide-5,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),107
+Polyglyceryl-10 Myristate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),106
+Steareth-2,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),106
+Hydroxyethyl Urea,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),105
+Caramel,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),103
+Theobroma Cacao Seed Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),103
+Nelumbo Nucifera Flower Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),101
+Sodium Cocoamphoacetate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),101
+Diisopropyl Adipate,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),101
+Aloe Barbadensis Flower Extract,0.2,0.3,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),101
+Potassium Phosphate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),99
+Oleic Acid,0.0,0.7,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),99
+Synthetic Fluorphlogopite,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),99
+Hydroxypropyl Starch Phosphate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),96
+Lactococcus Ferment Lysate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),95
+Sodium Lauroyl Sarcosinate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),95
+Glyceryl Polymethacrylate,0.2,0.4,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),95
+Disodium Cocoyl Glutamate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),94
+Glycine Soja Seed Extract,0.2,0.3,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),94
+Vinyl Dimethicone/Methicone Silsesquioxane Crosspolymer,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),94
+Cyclodextrin,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),94
+Lactobacillus Ferment Lysate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),93
+Glyceryl Glucoside,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),92
+C12-14 Pareth-12,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),92
+Alpha-Arbutin,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),91
+Beta-Carotene,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),91
+Hamamelis Virginiana Leaf Extract,1.0,0.3,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),91
+Polyglyceryl-10 Stearate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),91
+Citrus Paradisi Peel Oil,0.2,0.2,0.3,1,,turunan aturan dari ingredients_category.xlsx (function/warning),91
+Erythritol,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),90
+Sodium C14-16 Olefin Sulfonate,0.8,0.1,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),90
+PEG-40 Stearate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),90
+Oryza Sativa Bran Oil,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),89
+Sodium Lauroyl Glutamate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),89
+Saccharomyces Ferment Filtrate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),88
+Ci 15985,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),88
+Silica Dimethyl Silylate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),88
+Leucine,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),88
+Benzyl Glycol,0.3,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),85
+Magnesium Chloride,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),85
+Malic Acid,0.2,0.2,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),85
+Polyglyceryl-10 Oleate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),85
+Actinidia Chinensis Fruit Extract,0.2,0.3,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),84
+Camellia Sinensis Leaf Water,0.3,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),83
+Borago Officinalis Seed Oil,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),83
+Mandelic Acid,0.2,0.2,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),83
+Coffea Arabica Seed Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),83
+Sodium Phosphate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),83
+Camellia Japonica Seed Oil,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),83
+Hydrolyzed Glycosaminoglycans,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),82
+Sodium Cocoyl Glycinate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),82
+Glycine Soja Sterols,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),82
+Folic Acid,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),82
+Lavandula Hybrida Oil,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),82
+Mentha Piperita Oil,0.2,0.2,0.2,1,,turunan aturan dari ingredients_category.xlsx (function/warning),82
+Isopentyldiol,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),81
+Hydrolyzed Rice Protein,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),81
+Galactomyces Ferment Filtrate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),81
+Menthyl Lactate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),80
+Methylisothiazolinone,0.2,0.1,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),80
+Olea Europaea Leaf Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),80
+Avena Sativa Kernel Flour,0.4,0.2,0.8,0,,turunan aturan dari ingredients_category.xlsx (function/warning),77
+Ceramide As,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),74
+Trisiloxane,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),74
+Paeonia Suffruticosa Root Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),73
+Pyridoxine Hcl,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),73
+Undaria Pinnatifida Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),73
+O-Cymen-5-Ol,0.2,0.1,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),72
+Pueraria Lobata Root Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),72
+Dioscorea Japonica Root Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),72
+Farnesol,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),72
+Arbutin,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),72
+Tyrosine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),71
+Ci 17200,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),71
+Calcium Pantothenate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),70
+Diethylhexyl Syringylidenemalonate,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),69
+Acetyl Dipeptide-1 Cetyl Ester,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),69
+Hydrolyzed Silk,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),69
+Tridecane,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),68
+Artemisia Princeps Leaf Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),67
+Bentonite,0.4,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),67
+Glycolipids,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),66
+Eucalyptus Globulus Leaf Extract,0.2,0.2,0.2,1,,turunan aturan dari ingredients_category.xlsx (function/warning),66
+Undecane,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),66
+Gardenia Florida Fruit Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),66
+Salix Nigra Bark Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),65
+Rosmarinus Officinalis Extract,0.2,0.3,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),65
+Methionine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),64
+Palmitoyl Oligopeptide,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),64
+Papain,0.2,0.2,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),64
+Tremella Fuciformis Extract,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),64
+Oenothera Biennis Flower Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),63
+Polyquaternium-10,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),62
+Diethoxyethyl Succinate,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),62
+Ethyl Hexanediol,0.3,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),61
+Glycosyl Trehalose,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),61
+Salvia Hispanica Seed Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),61
+Saccharide Hydrolysate,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),60
+Hexyl Laurate,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),60
+Hydrated Silica,0.4,0.2,0.8,0,,turunan aturan dari ingredients_category.xlsx (function/warning),59
+Elaeis Guineensis Oil,0.0,0.7,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),59
+Riboflavin,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),59
+Sodium Sulfate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),59
+Sh-Oligopeptide-1,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),59
+Thiamine Hcl,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),58
+Lactobionic Acid,0.2,0.9,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),58
+Raspberry Ketone,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),58
+Phytosteryl/Octyldodecyl Lauroyl Glutamate,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),58
+Hydrogenated Palm Glycerides Citrate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),58
+Polyglyceryl-3 Distearate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),57
+Bambusa Vulgaris Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),56
+Tremella Fuciformis Sporocarp Extract,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),56
+Paeonia Lactiflora Root Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),56
+Hordeum Vulgare Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),55
+Quillaja Saponaria Bark Extract,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),55
+Solanum Lycopersicum Fruit Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),55
+Phellinus Linteus Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),54
+Pvm/Ma Copolymer,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),54
+Tripeptide-1,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),54
+Terephthalylidene Dicamphor Sulfonic Acid,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),53
+Octyldodeceth-16,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),53
+Illicium Verum Fruit Extract,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),53
+Dimethylmethoxy Chromanol,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),53
+Salvia Sclarea Oil,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),52
+Lysine Hcl,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),52
+Cysteine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),51
+Methylchloroisothiazolinone,0.2,0.1,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),51
+Pinus Palustris Leaf Extract,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),50
+Potassium Cocoate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),50
+Pyridoxine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),50
+Glycyrrhiza Uralensis Root Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),50
+Lauryl Hydroxysultaine,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),50
+Cucumis Melo Fruit Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),49
+Juniperus Mexicana Oil,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),49
+Amaranthus Caudatus Seed Extract,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),49
+Agar,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),48
+Potassium Chloride,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),48
+Methyl Glucose Sesquistearate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),48
+Camellia Sinensis Seed Oil,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),48
+Polyglyceryl-6 Distearate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),48
+Dipeptide Diaminobutyroyl Benzylamide Diacetate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),47
+Melaleuca Alternifolia Leaf Water,0.3,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),47
+Myrciaria Dubia Fruit Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),47
+Saccharomyces Ferment,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),47
+Prunus Persica Fruit Extract,0.2,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),47
+Brassica Campestris Sterols,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),46
+Hydroxyphenyl Propamidobenzoic Acid,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),46
+Mangifera Indica Fruit Extract,0.2,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),46
+Chamomilla Recutita Flower Oil,0.2,0.7,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),46
+Betaine Salicylate,0.2,0.2,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),46
+Kojic Acid,0.2,0.3,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),46
+Cynara Scolymus Leaf Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),45
+Ci 16035,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),45
+Phosphatidylcholine,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),45
+Brassica Oleracea Capitata Leaf Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),44
+Diphenylsiloxy Phenyl Trimethicone,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),44
+Sodium Acetate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),43
+PEG/PPG-17/6 Copolymer,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),43
+Hexapeptide-9,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),42
+Hydrolyzed Vegetable Protein,0.2,0.9,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),42
+Sodium Sulfite,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),42
+Thermus Thermophillus Ferment,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),42
+Glycosphingolipids,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),42
+Nymphaea Alba Flower Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),42
+Morus Alba Leaf Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),42
+Chamaecyparis Obtusa Water,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),41
+Cetyl Hydroxyethylcellulose,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),41
+Sodium Carboxymethyl Beta-Glucan,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),41
+Morus Alba Root Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),40
+Glycoproteins,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),40
+Centella Asiatica Leaf Water,0.3,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),40
+Haematococcus Pluvialis Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),39
+Hydrolyzed Algin,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),39
+Tocotrienols,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),39
+Diphenyl Dimethicone,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),39
+Malt Extract,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),39
+Ammonium Acryloyldimethyltaurate/Beheneth-25 Methacrylate Crosspolymer,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),39
+Oligopeptide-1,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),39
+Imidazolidinyl Urea,0.2,0.1,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),38
+Amylopectin,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),38
+PEG/PPG-14/7 Dimethyl Ether,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),38
+Fructan,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),38
+Sucrose Distearate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),38
+Hedera Helix Leaf/Stem Extract,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),38
+Retinal,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),38
+Coptis Japonica Root Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),37
+Maris Aqua,0.5,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),37
+Acetyl Octapeptide-3,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),37
+Sh-Polypeptide-1,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),36
+Aminopropyl Ascorbyl Phosphate,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),35
+Sodium Palmitoyl Proline,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),35
+Citrus Reticulata Peel Extract,0.2,0.3,0.3,1,,turunan aturan dari ingredients_category.xlsx (function/warning),34
+Nonapeptide-1,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),34
+Sodium Metaphosphate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),34
+Sodium Benzotriazolyl Butylphenol Sulfonate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),34
+Bifida Ferment Filtrate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),33
+Pyrus Communis Fruit Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),33
+Malus Domestica Fruit Cell Culture Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),32
+Sh-Oligopeptide-2,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),32
+Streptococcus Thermophilus Ferment,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),32
+Glycereth-25 Pca Isostearate,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),32
+Hippophae Rhamnoides Fruit Oil,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),32
+Bacillus Ferment,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),32
+Iris Florentina Root Extract,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),31
+Lycium Chinense Fruit Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),31
+Sodium Bisulfite,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),31
+Hibiscus Esculentus Fruit Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),30
+Sodium Cocoyl Alaninate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),30
+Sodium Methyl Stearoyl Taurate,0.6,0.2,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),30
+Hydrolyzed Elastin,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),30
+PEG/PPG/Polybutylene Glycol-8/5/3 Glycerin,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),30
+Phenylethyl Resorcinol,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),30
+PPG-13-Decyltetradeceth-24,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),30
+Sophora Angustifolia Root Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),30
+Cocamide Dea,0.2,0.2,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),30
+Maltose,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),29
+Sodium Dna,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),29
+Methyl Gluceth-10,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),29
+Collagen Amino Acids,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),29
+Succinic Acid,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),28
+Amber Powder,0.4,0.0,0.8,0,,turunan aturan dari ingredients_category.xlsx (function/warning),28
+Acetyl Glutamine,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),28
+Potassium Benzoate,0.2,0.1,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),28
+Acmella Oleracea Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),27
+Acetyl Tetrapeptide-11,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),27
+Benzalkonium Chloride,0.2,0.1,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),27
+Hexapeptide-11,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),27
+PEG-150,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),26
+Pinus Densiflora Leaf Extract,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),26
+Nelumbo Nucifera Leaf Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),26
+Juniperus Virginiana Oil,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),26
+Bellis Perennis Flower Extract,0.2,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),26
+Sodium Polyaspartate,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),25
+Tuber Magnatum Extract,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),25
+Vinegar,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),25
+Bromelain,0.2,0.2,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),25
+Maltooligosyl Glucoside,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),24
+Lilium Candidum Bulb Extract,0.2,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),24
+Helianthus Annuus Sprout Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),24
+Saccharomyces/Rice Ferment Filtrate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),24
+Hamamelis Virginiana Leaf Water,1.0,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),24
+Gaultheria Procumbens Leaf Extract,0.2,0.2,0.2,1,,turunan aturan dari ingredients_category.xlsx (function/warning),24
+Acetyl Tetrapeptide-2,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),23
+Protease,0.2,0.2,0.4,1,,turunan aturan dari ingredients_category.xlsx (function/warning),23
+Centella Asiatica Root Extract,0.2,0.3,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),23
+Zinc Stearate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),23
+Fomes Officinalis Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),23
+Polyquaternium-67,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),22
+Polyglyceryl-6 Laurate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),22
+Ecklonia Cava Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),22
+Saxifraga Sarmentosa Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),22
+Pyrus Malus Fruit Water,0.3,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),22
+Rehmannia Glutinosa Root Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),22
+Tea-Cocoyl Glutamate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),22
+Linoleamidopropyl Pg-Dimonium Chloride Phosphate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),21
+Collagen Extract,0.2,0.4,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),21
+Sericin,0.2,0.4,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),20
+Candelilla/Jojoba/Rice Bran Polyglyceryl-3 Esters,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),20
+Diglucosyl Gallic Acid,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),20
+"2,3-Butanediol",0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),20
+Disiloxane,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),20
+Bacillus/Soybean Ferment Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),19
+Oryza Sativa Bran Water,0.3,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),19
+Melanin,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),19
+Milk Protein Extract,0.2,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),19
+Myristyl Glucoside,0.6,0.2,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),18
+Cladosiphon Okamuranus Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),18
+Triticum Vulgare Sprout Extract,0.2,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),18
+Dimethylsilanol Hyaluronate,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),18
+Polyglyceryl-4 Laurate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),18
+Pyrus Malus Juice,0.3,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),17
+Buteth-3,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),17
+Crocus Sativus Flower Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),17
+Sodium Nitrate,0.2,0.1,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),17
+Cocamidopropyl Pg-Dimonium Chloride Phosphate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),17
+2-O-Ethyl Ascorbic Acid,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),17
+Oligopeptide-2,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),17
+Stellaria Media Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),16
+Hectorite,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),16
+Tributyl Citrate,0.3,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),16
+Abies Sibirica Oil,0.2,0.7,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),16
+Tripeptide-29,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),16
+Raphanus Sativus Seed Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),16
+Ci 77288,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),16
+Hydroxypropyl Tetrahydropyrantriol,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),16
+Artemisia Vulgaris Oil,0.2,0.7,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),16
+Mentha Viridis Extract,0.2,0.2,0.2,1,,turunan aturan dari ingredients_category.xlsx (function/warning),16
+Ci 61570,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),15
+Hydrolyzed Gardenia Florida Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),15
+C12-15 Alkyl Lactate,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),15
+Pantothenic Acid,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),15
+C12-13 Pareth-9,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),15
+Cetyl-Pg Hydroxyethyl Palmitamide,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),14
+Astragalus Membranaceus Root Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),14
+Panax Ginseng Root Water,0.3,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),14
+Cymbopogon Citratus Leaf Oil,0.2,0.2,0.2,1,,turunan aturan dari ingredients_category.xlsx (function/warning),14
+Sphingomonas Ferment Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),14
+Laureth-3,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),14
+Cocamidopropyl Dimethylamine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),14
+Corchorus Olitorius Leaf Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),14
+Hydrolyzed Ginseng Saponins,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),14
+Zea Mays Kernel Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),14
+Tamarindus Indica Seed Polysaccharide,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),14
+Anemarrhena Asphodeloides Root Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),14
+Nelumbo Nucifera Root Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),13
+Angelica Keiskei Extract,0.2,0.3,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),13
+Cryptomeria Japonica Leaf Extract,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),13
+Eriobotrya Japonica Leaf Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),13
+Lavandula Angustifolia Water,0.3,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),13
+PEG-400,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),13
+PEG-90M,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),13
+Caesalpinia Spinosa Fruit Pod Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),13
+Trideceth-9,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),13
+Ulva Lactuca Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),13
+Acetyl Heptapeptide-4,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),13
+Retinyl Acetate,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),12
+Potassium Cocoyl Glutamate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),12
+Sh-Polypeptide-22,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),12
+Citrus Reticulata Fruit Extract,0.2,0.3,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),12
+Mel Extract,0.2,0.9,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),12
+Arachis Hypogaea Oil,0.1,0.8,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),12
+Hydrolyzed Viola Tricolor Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),12
+Xylose,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),12
+Hexadecene,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),12
+Undecylenoyl Phenylalanine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),12
+Sodium Gluceptate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),11
+Rice Amino Acids,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),11
+Acetyl Tyrosine,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),11
+Brassica Rapa Leaf Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),11
+PEG-80 Sorbitan Laurate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),11
+Potassium Lactate,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),11
+Hexapeptide-2,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),11
+Sodium Hydrolyzed Potato Starch Dodecenylsuccinate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),11
+Melissa Officinalis Leaf Oil,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),11
+Methyl Diisopropyl Propionamide,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),11
+Salix Alba Bark Water,0.3,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),11
+Malus Domestica Fruit Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),10
+Hydrogenated Poly,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),10
+Vigna Radiata Seed Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),10
+Sclareolide,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),9
+Hydroxylated Lanolin,0.1,0.7,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),9
+Prunus Persica Flower Extract,0.2,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),9
+"Bis-Ethoxydiglycol Cyclohexane 1,4-Dicarboxylate",0.3,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),9
+Pogostemon Cablin Oil,0.2,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),9
+Sodium Lauroyl Aspartate,0.6,0.1,0.9,0,,turunan aturan dari ingredients_category.xlsx (function/warning),8
+Hydrolyzed Malt Extract,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),8
+Hydrolyzed Algae Extract,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),8
+PEG-12 Dimethicone Crosspolymer,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),8
+Citrus Aurantium Bergamia Leaf Extract,0.2,0.3,0.3,1,,turunan aturan dari ingredients_category.xlsx (function/warning),8
+Pinus Sylvestris Bud Extract,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),8
+Palmitoyl Grape Seed Extract,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),8
+Brassica Oleracea Italica Sprout Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),8
+Acetyl Tetrapeptide-5,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),8
+Oligopeptide-3,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),8
+Camellia Sinensis Leaf Powder,0.4,0.0,0.8,0,,turunan aturan dari ingredients_category.xlsx (function/warning),7
+Hydrolyzed Sclerotium Gum,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),7
+Glyoxal,0.2,0.1,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),7
+Lactobacillus/Soymilk Ferment Filtrate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),7
+Sodium Hyaluronate Dimethylsilanol,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),7
+Nephrite Powder,0.4,0.0,0.8,0,,turunan aturan dari ingredients_category.xlsx (function/warning),7
+Tetradecene,0.3,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),6
+Citrullus Vulgaris Fruit Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),6
+Ci 16255,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),6
+Panax Ginseng Seed Oil,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),6
+Polyglycerin-10,0.15,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),6
+Bis-PEG-12 Dimethicone,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),6
+Polygonatum Odoratum Rhizome Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),6
+Oryza Sativa Seed Protein,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),6
+Laurdimonium Hydroxypropyl Hydrolyzed Wheat Protein,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),5
+Scutellaria Alpina Flower/Leaf/Stem Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),5
+Artemisia Capillaris Leaf Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),5
+Aluminum/Magnesium Hydroxide Stearate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),5
+Ethyl Menthane Carboxamide,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),5
+Nelumbo Nucifera Germ Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),5
+Hydrolyzed Sponge,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),5
+Panax Ginseng Flower Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),5
+Nicotinoyl Dipeptide-22,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),5
+Cyperus Rotundus Root Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),5
+Morinda Citrifolia Leaf Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),4
+Cetearyl Dimethicone,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),4
+Prunus Mume Fruit Water,0.3,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),4
+Hydrogenated Palm Acid,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),4
+Stephania Tetrandra Root Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),4
+Collagen Water,0.2,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),4
+Myristoyl Pentapeptide-17,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),4
+Thymol Trimethoxycinnamate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),4
+Tris Citrate,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),3
+Panax Ginseng Leaf/Stem Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),3
+Capsicum Frutescens Fruit Extract,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),3
+Sophora Japonica Bud Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),3
+Hydrolyzed Soybean Extract,0.2,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),3
+Castoryl Maleate,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),3
+Quaternium-73,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),3
+Sh-Polypeptide-3,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),3
+Sodium Diethylenetriamine Pentamethylene Phosphonate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),3
+Coriandrum Sativum Extract,0.2,0.3,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),3
+Nicotinoyl Dipeptide-23,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),3
+Tranexamoyl Dipeptide-22,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Almond Oil/Polyglyceryl-10 Esters,0.2,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Acrylic Acid/Acrylamidomethyl Propane Sulfonic Acid Copolymer,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+2-Aminobutanol,0.2,0.2,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Zinc Pyrithione,0.4,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Hypochlorous Acid,0.2,0.1,0.7,1,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Lilium Tigrinum Bulb Extract,0.2,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Nicotinoyl Tripeptide-1,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+C12-14 Alketh-12,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Polyquaternium-112,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Caprylic/Capric Glycerides Polyglyceryl-10 Esters,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Polyglyceryl-4 Punicate,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Centella Asiatica Leaf/Stem Extract,0.2,0.3,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Pachyrhizus Erosus Root Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Tranexamoyl Dipeptide-23,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Brassica Campestris Sprout Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Steareth-30,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Aluminum Chlorohydrate,0.8,0.1,0.6,1,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Methoxy PEG-114/Poly,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Ethanol,1.0,0.2,0.5,1,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Dihydroxypropyl Arginine Hcl,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Hexapeptide-12,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Deoxyphytantriyl Palmitamide Mea,0.1,0.7,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Arisaema Amurense Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Ci 14720,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Magnesium Lactate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Gentiana Scabra Extract,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),2
+Octapeptide-2,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Pentapeptide-13,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+C12-13 Alketh-9,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Alanine/Histidine/Lysine Polypeptide Copper Hcl,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Centella Asiatica Leaf Vesicles,0.2,0.2,0.8,1,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Morinda Citrifolia Flower Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Potentilla Anserina Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Hydroxypropyltrimonium Chloride,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Nicotinoyl Dipeptide-24,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Ci 18965,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Citrus Unshiu Peel Powder,0.4,0.0,0.8,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Ci 77266,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Sodium Polynaphthalenesulfonate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Defatted Rice Bran,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Defatted Rice Bran Extract,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Hexapeptide-67 Palmitate,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Ethyl Ascorbyl Ether,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Tetrapeptide-44,0.2,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Ethyl Ascorbic Acid,0.2,0.3,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+2-Methylpropanediol,0.3,0.9,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),1
+Aqua,0.3,0.2,1.0,0,,turunan aturan dari ingredients_category.xlsx (function/warning),0
