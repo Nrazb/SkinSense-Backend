@@ -30,9 +30,9 @@ def main():
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     df.to_csv(OUTPUT_DIR / "dataset_summary.csv", index=False)
 
-    print("\n=== DISTRIBUSI DATASET SKINSENSE ===")
+    print("\nDISTRIBUSI DATASET SKINSENSE")
     print(df.to_string(index=False))
-    print("\n=== TOTAL DATA PER SPLIT ===")
+    print("\nTOTAL DATA PER SPLIT")
     print(df.groupby("split")["image_count"].sum())
 
     pivot = df.pivot(index="class", columns="split", values="image_count")

@@ -2,21 +2,11 @@ import json
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-from sklearn.metrics import (
-    ConfusionMatrixDisplay,
-    classification_report,
-    confusion_matrix,
-)
+from sklearn.metrics import (ConfusionMatrixDisplay, classification_report,confusion_matrix,)
 import tensorflow as tf
 
-from app.config import (
-    BATCH_SIZE,
-    CLASS_NAMES,
-    DATASET_PROCESSED_DIR,
-    IMAGE_SIZE,
-    MODEL_DIR,
-    OUTPUT_DIR,
-)
+from app.config import (BATCH_SIZE, CLASS_NAMES, DATASET_PROCESSED_DIR,
+    IMAGE_SIZE, MODEL_DIR, OUTPUT_DIR,)
 
 
 def main():
@@ -41,13 +31,8 @@ def main():
         raise FileNotFoundError(f"Folder test tidak ditemukan: {test_dir}")
 
     test_ds = tf.keras.utils.image_dataset_from_directory(
-        test_dir,
-        image_size=IMAGE_SIZE,
-        batch_size=BATCH_SIZE,
-        label_mode="int",
-        shuffle=False,
-        class_names=class_names,
-    )
+        test_dir, image_size=IMAGE_SIZE, batch_size=BATCH_SIZE,
+        label_mode="int", shuffle=False, class_names=class_names,)
 
     y_true = np.concatenate([labels.numpy() for _, labels in test_ds])
     probabilities = model.predict(test_ds, verbose=1)
@@ -57,25 +42,13 @@ def main():
     report_dir.mkdir(parents=True, exist_ok=True)
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-    report = classification_report(
-        y_true,
-        y_pred,
-        labels=list(range(len(class_names))),
-        target_names=class_names,
-        digits=4,
-        zero_division=0,
-    )
+    report = classification_report(y_true, y_pred, labels=list(range(len(class_names))),
+        target_names=class_names, digits=4, zero_division=0,)
     report_path = report_dir / "classification_report.txt"
     report_path.write_text(report, encoding="utf-8")
 
-    report_dict = classification_report(
-        y_true,
-        y_pred,
-        labels=list(range(len(class_names))),
-        target_names=class_names,
-        output_dict=True,
-        zero_division=0,
-    )
+    report_dict = classification_report(y_true, y_pred, labels=list(range(len(class_names))),
+        target_names=class_names, output_dict=True, zero_division=0,)
     pd.DataFrame(report_dict).transpose().to_csv(report_dir / "classification_report.csv")
 
     cm = confusion_matrix(y_true, y_pred, labels=list(range(len(class_names))))

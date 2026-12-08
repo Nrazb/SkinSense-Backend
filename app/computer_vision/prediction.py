@@ -3,9 +3,15 @@ import tensorflow as tf
 
 from pathlib import Path
 
-from app.config import MODEL_DIR, CLASS_NAMES, IMAGE_SIZE
+from app.config import MODEL_DIR, CLASS_NAMES
 from app.computer_vision.preprocessing import FacePreprocessor
 
+# Status yang dihasilkan oleh FacePreprocessor.process_image()
+VALID_STATUSES = {
+    "face_cropped",
+    "face_detected_no_crop",
+    "closeup_no_crop",
+}
 
 class SkinPredictor:
 
@@ -28,34 +34,21 @@ class SkinPredictor:
             )
 
     def predict(self, image_path):
-
         image_path = Path(image_path)
 
         if not image_path.exists():
             raise FileNotFoundError(
-                f"Gambar tidak ditemukan: {image_path}"
-            )
+                f"Gambar tidak ditemukan: {image_path}")
 
         result = self.preprocessor.process(str(image_path))
 
         if not isinstance(result, dict):
             raise ValueError(
-                "Output preprocessing harus berupa dictionary."
-            )
+                "Output preprocessing harus berupa dictionary.")
 
-        # Status yang dihasilkan oleh FacePreprocessor.process_image()
-        valid_statuses = [
-            "face_cropped",
-            "face_detected_no_crop",
-            "closeup_no_crop",
-            "face_detected",
-            "fallback_assumed_pre_cropped",
-        ]
-
-        if result.get("status") not in valid_statuses:
+        if result.get("status") not in VALID_STATUSES:
             raise ValueError(
-                f"Preprocessing gagal: {result.get('status')}"
-            )
+                f"Preprocessing gagal: {result.get('status')}")
 
         image = result.get("processed")
 
@@ -64,16 +57,11 @@ class SkinPredictor:
 
         image = np.asarray(image)
 
+        # Ukuran sudah dijamin 224x224 oleh resize_with_padding.
         if image.ndim != 3 or image.shape[-1] != 3:
             raise ValueError(
                 "Gambar harus memiliki 3 channel RGB."
             )
-
-        if image.shape[:2] != IMAGE_SIZE:
-            image = tf.image.resize(
-                image,
-                IMAGE_SIZE
-            ).numpy()
 
         image = image.astype("float32")
         image = np.expand_dims(image, axis=0)

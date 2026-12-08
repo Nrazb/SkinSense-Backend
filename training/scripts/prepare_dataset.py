@@ -144,6 +144,18 @@ def main():
     failed = len(df) - success
     print(f"\nPREPROCESSING SELESAI | Total: {len(log_rows)} | Berhasil: {success} | Gagal: {failed}")
 
+    if not df.empty:
+        df["berhasil"] = df["result"] == "success"
+        summary = (
+            df.groupby(["split", "class"])["berhasil"]
+            .agg(total="size", berhasil="sum")
+            .reset_index()
+        )
+        summary["ditolak"] = summary["total"] - summary["berhasil"]
+        summary.to_csv(OUTPUT_DIR / "preprocessing_summary.csv", index=False)
+        print("\n=== RINGKASAN PER SPLIT DAN KELAS ===")
+        print(summary.to_string(index=False))
+
 
 if __name__ == "__main__":
     main()

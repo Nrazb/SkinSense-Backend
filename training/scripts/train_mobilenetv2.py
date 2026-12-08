@@ -195,15 +195,9 @@ def main():
 
     model.compile(
         optimizer=tf.keras.optimizers.Adam(learning_rate=1e-5),
-        loss="categorical_crossentropy",
-        metrics=["accuracy"],
-    )
-    history2 = model.fit(
-        train_ds,
-        validation_data=val_ds,
-        epochs=15,
-        callbacks=create_callbacks(stage2_checkpoint),
-    )
+        loss="categorical_crossentropy", metrics=["accuracy"],)
+    history2 = model.fit(train_ds, validation_data=val_ds,
+        epochs=15, callbacks=create_callbacks(stage2_checkpoint),)
     model.load_weights(stage2_checkpoint)
     stage2_loss, stage2_accuracy = model.evaluate(val_ds, verbose=0)
 

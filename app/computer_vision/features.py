@@ -13,14 +13,8 @@ def extract_features(rgb_image):
     edges = cv2.Canny(gray, 100, 200)
 
     quantized = (gray // 8).astype(np.uint8)
-    glcm = graycomatrix(
-        quantized,
-        distances=[1],
-        angles=[0, np.pi / 4, np.pi / 2, 3 * np.pi / 4],
-        levels=32,
-        symmetric=True,
-        normed=True,
-    )
+    glcm = graycomatrix(quantized, distances=[1],angles=[0, np.pi / 4, np.pi / 2, 3 * np.pi / 4],
+        levels=32, symmetric=True, normed=True,)
 
     features = {
         "intensity_mean": float(np.mean(gray)),

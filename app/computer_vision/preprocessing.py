@@ -7,6 +7,10 @@ ENABLE_FACE_CROP = False
 MIN_SKIN_RATIO = 0.25
 
 
+class InvalidImageError(ValueError):
+    """Gambar ditolak karena masalah input (rusak, terlalu kecil, bukan kulit)."""
+
+
 def read_image(path):
     data = np.fromfile(str(path), dtype=np.uint8)
     if data.size == 0:
@@ -88,13 +92,13 @@ class FacePreprocessor:
     def process(self, image_path):
         image = read_image(image_path)
         if image is None:
-            raise ValueError(f"Gambar tidak bisa dibaca: {image_path}")
+            raise InvalidImageError("Gambar tidak bisa dibaca atau file rusak.")
         return self.process_image(image)
 
     def process_image(self, image):
         height, width = image.shape[:2]
         if height < 50 or width < 50:
-            raise ValueError("Ukuran gambar terlalu kecil.")
+            raise InvalidImageError("Ukuran gambar terlalu kecil.")
 
         original = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
         gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
@@ -103,7 +107,7 @@ class FacePreprocessor:
         skin_ratio = compute_skin_ratio(image)
 
         if not has_face and skin_ratio < MIN_SKIN_RATIO:
-            raise ValueError(
+            raise InvalidImageError(
                 f"Bukan wajah close-up / rasio kulit terlalu rendah ({skin_ratio:.2f})."
             )
 
@@ -123,7 +127,7 @@ class FacePreprocessor:
             status = "face_detected_no_crop" if has_face else "closeup_no_crop"
 
         if selected_image.size == 0:
-            raise ValueError("Area gambar tidak valid.")
+            raise InvalidImageError("Area gambar tidak valid.")
 
         lab = cv2.cvtColor(selected_image, cv2.COLOR_BGR2LAB)
         l_channel, a_channel, b_channel = cv2.split(lab)

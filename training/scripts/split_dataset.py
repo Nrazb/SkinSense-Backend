@@ -32,21 +32,12 @@ def split_dataset():
         labels = [class_name] * len(images)
 
         train_images, temp_images, _, temp_labels = train_test_split(
-            images,
-            labels,
-            test_size=0.20,
-            random_state=SEED,
-            shuffle=True,
-            stratify=labels,
-        )
+            images,labels, test_size=0.20, random_state=SEED,
+            shuffle=True, stratify=labels,)
 
         val_images, test_images = train_test_split(
-            temp_images,
-            test_size=0.50,
-            random_state=SEED,
-            shuffle=True,
-            stratify=temp_labels,
-        )
+            temp_images, test_size=0.50, random_state=SEED,
+            shuffle=True, stratify=temp_labels,)
 
         results = {
             "train": train_images,

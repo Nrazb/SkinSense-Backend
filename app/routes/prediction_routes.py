@@ -1,3 +1,9 @@
+import logging
+import os
+import tempfile
+import threading
+from pathlib import Path
+
 from fastapi import (
     APIRouter,
     UploadFile,
@@ -5,24 +11,23 @@ from fastapi import (
     HTTPException,
     Form
 )
-from pathlib import Path
-import tempfile
-import os
+from fastapi.concurrency import run_in_threadpool
 
 from app.computer_vision.prediction import SkinPredictor
+from app.computer_vision.preprocessing import InvalidImageError
 from app.recommendation.service import RecommendationService
 
+logger = logging.getLogger(__name__)
 
 router = APIRouter(
     prefix="/api/predictions",
     tags=["Skin Detection"]
 )
 
-# Model CNN dimuat satu kali.
-predictor = SkinPredictor()
-
-# RecommendationService dibuat saat pertama kali dibutuhkan.
-recommendation_service = None
+# Model CNN dan RecommendationService dimuat saat pertama kali dibutuhkan.
+_predictor = None
+_recommendation_service = None
+_load_lock = threading.Lock()
 
 ALLOWED_EXTENSIONS = {
     ".jpg",
@@ -33,14 +38,40 @@ ALLOWED_EXTENSIONS = {
 
 MAX_FILE_SIZE = 10 * 1024 * 1024
 
+SERVER_ERROR_DETAIL = "Terjadi kesalahan pada server saat memproses gambar."
+
+
+def get_predictor():
+    global _predictor
+
+    if _predictor is None:
+        with _load_lock:
+            if _predictor is None:
+                _predictor = SkinPredictor()
+
+    return _predictor
+
 
 def get_recommendation_service():
-    global recommendation_service
+    global _recommendation_service
 
-    if recommendation_service is None:
-        recommendation_service = RecommendationService()
+    if _recommendation_service is None:
+        with _load_lock:
+            if _recommendation_service is None:
+                _recommendation_service = RecommendationService()
 
-    return recommendation_service
+    return _recommendation_service
+
+
+async def load_predictor():
+    try:
+        return await run_in_threadpool(get_predictor)
+    except FileNotFoundError:
+        logger.exception("Model klasifikasi tidak ditemukan.")
+        raise HTTPException(
+            status_code=503,
+            detail="Model klasifikasi belum tersedia."
+        )
 
 
 def parse_list(value: str) -> list[str]:
@@ -93,18 +124,16 @@ def normalize_probabilities(probabilities: dict) -> dict:
     }
 
 
-# ==========================================
-# ENDPOINT 1: DETEKSI JENIS KULIT SAJA
-
-
+# ENDPOINT 1: DETEKSI JENIS KULIT
 @router.post("/detect")
 async def detect_skin(file: UploadFile = File(...)):
     temp_path = None
 
     try:
         temp_path = await save_temp_image(file)
+        predictor = await load_predictor()
 
-        result = predictor.predict(temp_path)
+        result = await run_in_threadpool(predictor.predict, temp_path)
 
         return {
             "success": True,
@@ -115,11 +144,13 @@ async def detect_skin(file: UploadFile = File(...)):
     except HTTPException:
         raise
 
-    except Exception as e:
-        raise HTTPException(
-            status_code=500,
-            detail=f"Gagal melakukan deteksi: {str(e)}"
-        )
+    except InvalidImageError as e:
+        # Kesalahan input (bukan wajah/kulit, gambar rusak, terlalu kecil).
+        raise HTTPException(status_code=422, detail=str(e))
+
+    except Exception:
+        logger.exception("Gagal melakukan deteksi.")
+        raise HTTPException(status_code=500, detail=SERVER_ERROR_DETAIL)
 
     finally:
         if temp_path and os.path.exists(temp_path):
@@ -127,8 +158,8 @@ async def detect_skin(file: UploadFile = File(...)):
 
         await file.close()
 
-# ENDPOINT 2: DETEKSI + REKOMENDASI
 
+# ENDPOINT 2: DETEKSI + REKOMENDASI
 @router.post("/detect-and-recommend")
 async def detect_and_recommend(
     file: UploadFile = File(...),
@@ -144,8 +175,9 @@ async def detect_and_recommend(
         # 1. Simpan foto sementara.
         temp_path = await save_temp_image(file)
 
-        # 2. Jalankan klasifikasi CNN.
-        classification = predictor.predict(temp_path)
+        # 2. Jalankan klasifikasi CNN (di thread terpisah).
+        predictor = await load_predictor()
+        classification = await run_in_threadpool(predictor.predict, temp_path)
 
         # Probabilitas asli dalam persentase.
         probabilities = classification["probabilities"]
@@ -169,10 +201,11 @@ async def detect_and_recommend(
         category_list = parse_list(categories)
 
         # 5. Ambil recommendation service.
-        service = get_recommendation_service()
+        service = await run_in_threadpool(get_recommendation_service)
 
         # 6. Rekomendasi produk.
-        products = service.recommend_products(
+        products = await run_in_threadpool(
+            service.recommend_products,
             skin_probabilities=fuzzy_probabilities,
             sensitivity=sensitivity,
             allergies=allergy_list,
@@ -182,7 +215,8 @@ async def detect_and_recommend(
         )
 
         # 7. Rekomendasi perawatan.
-        treatments = service.recommend_treatments(
+        treatments = await run_in_threadpool(
+            service.recommend_treatments,
             skin_probabilities=fuzzy_probabilities,
             sensitivity=sensitivity,
             top_n=top_n
@@ -212,11 +246,12 @@ async def detect_and_recommend(
     except HTTPException:
         raise
 
-    except Exception as e:
-        raise HTTPException(
-            status_code=500,
-            detail=f"Gagal melakukan deteksi dan rekomendasi: {str(e)}"
-        )
+    except InvalidImageError as e:
+        raise HTTPException(status_code=422, detail=str(e))
+
+    except Exception:
+        logger.exception("Gagal melakukan deteksi dan rekomendasi.")
+        raise HTTPException(status_code=500, detail=SERVER_ERROR_DETAIL)
 
     finally:
         if temp_path and os.path.exists(temp_path):

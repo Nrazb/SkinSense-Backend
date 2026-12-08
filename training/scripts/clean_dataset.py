@@ -1,4 +1,5 @@
 import hashlib
+from collections import defaultdict
 from pathlib import Path
 import shutil
 
@@ -43,21 +44,14 @@ def adjust_brightness_gentle(bgr_image, brightness):
         )
     elif brightness > MAX_BRIGHTNESS:
         target = 195.0
-        gamma = np.clip(
-            np.log(target / 255.0) / np.log(min(brightness, 254.0) / 255.0),
-            1.05,
-            1.40,
-        )
+        gamma = np.clip(np.log(target / 255.0) / np.log(min(brightness, 254.0) / 255.0),1.05,1.40,)
     else:
         return bgr_image, None
 
-    inv_gamma = 1.0 / gamma
-    table = np.array(
-        [((i / 255.0) ** inv_gamma) * 255 for i in range(256)],
-        dtype=np.uint8,
-    )
+    # Gamma sudah dihitung sebagai eksponen langsung,
+    # sehingga gamma < 1 mencerahkan dan gamma > 1 menggelapkan.
+    table = np.array([((i / 255.0) ** gamma) * 255 for i in range(256)],dtype=np.uint8,)
     return cv2.LUT(bgr_image, table), f"gamma({gamma:.2f})"
-
 
 def upscale_if_small(bgr_image):
     h, w = bgr_image.shape[:2]
@@ -132,45 +126,67 @@ def repair_image(image_path, detector):
     return True, "unchanged", "Sudah baik tanpa perbaikan", img, metrics
 
 
-def clean_dataset():
-    detector = create_face_detector()
-    records = []
-
-    if CLEAN_DIR.exists():
-        shutil.rmtree(CLEAN_DIR)
-
-    for class_name in CLASS_NAMES:
-        source_class = SOURCE_DIR / class_name
-        if not source_class.exists():
-            raise FileNotFoundError(f"Folder tidak ditemukan: {source_class}")
-        (CLEAN_DIR / class_name).mkdir(parents=True, exist_ok=True)
-
+def collect_images():
     image_paths = []
     for class_name in CLASS_NAMES:
         class_dir = SOURCE_DIR / class_name
         for path in sorted(class_dir.rglob("*")):
             if path.is_file() and path.suffix.lower() in SUPPORTED_EXTENSIONS:
                 image_paths.append((path, class_name))
+    return image_paths
 
-    seen_hash = {}
-    for image_path, class_name in tqdm(image_paths, desc="Cleaning dataset"):
-        digest = file_md5(image_path)
+
+def clean_dataset():
+    # Validasi folder sumber dulu, sebelum menghapus hasil cleaning lama.
+    for class_name in CLASS_NAMES:
+        source_class = SOURCE_DIR / class_name
+        if not source_class.exists():
+            raise FileNotFoundError(f"Folder tidak ditemukan: {source_class}")
+
+    detector = create_face_detector()
+    records = []
+
+    if CLEAN_DIR.exists():
+        shutil.rmtree(CLEAN_DIR)
+    for class_name in CLASS_NAMES:
+        (CLEAN_DIR / class_name).mkdir(parents=True, exist_ok=True)
+
+    image_paths = collect_images()
+
+    # Pass 1: hitung hash semua file dan catat kelas tempat tiap hash muncul.
+    digests = [file_md5(path) for path, _ in tqdm(image_paths, desc="Hashing")]
+    classes_by_hash = defaultdict(set)
+    for (_, class_name), digest in zip(image_paths, digests):
+        classes_by_hash[digest].add(class_name)
+
+    # Pass 2: buang konflik label, duplikat, lalu perbaiki gambar.
+    seen_hash = set()
+    for (image_path, class_name), digest in tqdm(
+        list(zip(image_paths, digests)), desc="Cleaning dataset"
+    ):
+        conflict_classes = classes_by_hash[digest]
+        if len(conflict_classes) > 1:
+            # Label tidak bisa dipercaya, jadi semua salinan dibuang.
+            records.append({
+                "filename": image_path.name,
+                "source": str(image_path),
+                "class": class_name,
+                "status": "label_conflict_removed",
+                "reason": "Konflik label: file identik ada di kelas "
+                          + ", ".join(sorted(conflict_classes)),
+            })
+            continue
+
         if digest in seen_hash:
-            first_class = seen_hash[digest]
-            reason = (
-                f"Duplikat lintas kelas (label konflik dengan '{first_class}')"
-                if first_class != class_name
-                else "Duplikat file identik"
-            )
             records.append({
                 "filename": image_path.name,
                 "source": str(image_path),
                 "class": class_name,
                 "status": "duplicate_skipped",
-                "reason": reason,
+                "reason": "Duplikat file identik",
             })
             continue
-        seen_hash[digest] = class_name
+        seen_hash.add(digest)
 
         ok, status, reason, out_img, metrics = repair_image(image_path, detector)
 
@@ -210,6 +226,7 @@ def clean_dataset():
     print("Tidak berubah (salin asli):", (df["status"] == "unchanged").sum())
     print("Diperbaiki (repaired):", (df["status"] == "repaired").sum())
     print("Duplikat dilewati:", (df["status"] == "duplicate_skipped").sum())
+    print("Konflik label dibuang:", (df["status"] == "label_conflict_removed").sum())
     print("File rusak/tidak terbaca:", (df["status"] == "unreadable").sum())
 
 
