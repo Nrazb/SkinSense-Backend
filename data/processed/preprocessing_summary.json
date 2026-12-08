@@ -1,0 +1,6 @@
+{
+  "total_products":10001.0,
+  "products_with_matched_ingredients":9966.0,
+  "products_without_match":35.0,
+  "mean_ingredient_coverage":0.6288291479
+}
