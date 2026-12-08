@@ -1,5 +1,0 @@
-treatment_id,name,category,description,oil_control,hydration,gentleness
-T001,Gentle facial cleansing,Cleansing,Pembersihan wajah lembut,0.70,0.65,0.90
-T002,Hydrating treatment,Hydration,Perawatan yang berfokus pada hidrasi,0.30,0.95,0.90
-T003,Oil control treatment,Oil control,Perawatan yang berfokus pada kontrol minyak,0.95,0.40,0.65
-T004,Soothing treatment,Soothing,Perawatan yang berfokus pada menenangkan kulit,0.40,0.80,1.00
